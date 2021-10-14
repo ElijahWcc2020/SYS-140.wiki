@@ -5,7 +5,8 @@ The number system we are most familiar with
 Uses 10 digits
 
 Binary
-The simplest counting system
+The simplest counting system 
+
 Used as the foundation for programming
 Uses 2 digits, 1 and 0
 
@@ -21,11 +22,11 @@ One digit in hexadecimal represents four digits (bits) in binary
 
 Binary to Decimal Conversion Examples:
 
-11112	= 810 + 410 + 210 + 110
-	= 1510
+1111~2~	= 8~10~ + 4~10~ + 2~10~ + 1~10~
+	= 15~10~
 
-10112	= 810 + 010 + 210 + 110
-	= 1110
+1011~2~	= 8~10~ + 0~10~ + 2~10~ + 1~10~
+	= 11~10~
 
 
 
